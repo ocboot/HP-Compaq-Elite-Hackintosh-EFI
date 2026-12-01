@@ -1,0 +1,30 @@
+{
+  "repo": "HP-Compaq-Elite-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Desktop",
+  "display_name": "HP Compaq Elite",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for HP Compaq Elite (1 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "desktop",
+    "intel",
+    "hp",
+    "compaq",
+    "elite"
+  ],
+  "models": [
+    {
+      "rel": "台式机/Intel/HP/HP Compaq Elite/HP Compaq Elite 8380 CMT Business PC",
+      "slug": "hp-compaq-elite-8380-efi",
+      "title_en": "HP Compaq Elite 8380",
+      "folder": "HP-Compaq-Elite-8380",
+      "version": "1.0.8"
+    }
+  ]
+}
