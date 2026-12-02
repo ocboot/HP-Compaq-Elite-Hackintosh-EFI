@@ -17,7 +17,7 @@
 
 ## Supported Models
 
-- **HP Compaq Elite 8380** — [EFI Download](https://github.com/ocboot/HP-Compaq-Elite-Hackintosh-EFI/releases/download/latest/HP-Compaq-Elite-8380-EFI.7z) · [Details](https://ocboot.com/hp-compaq-elite-8380-efi/)
+- **HP Compaq Elite 8380** — [EFI Download](https://github.com/ocboot/HP-Compaq-Elite-Hackintosh-EFI/releases/download/latest/HP-Compaq-Elite-8380-EFI.7z) · [Details](https://ocboot.com/hp-compaq-elite-8380-hackintosh-efi/)
 
 ## Installation Guide
 
